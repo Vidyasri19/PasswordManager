@@ -1,0 +1,188 @@
+.pm-bg {
+  min-height: 100vh;
+  background-color: #9ba9eb;
+  display: flex;
+  justify-content: center;
+  padding: 24px 12px;
+}
+
+.pm-container {
+  width: 100%;
+  max-width: 980px;
+}
+
+.app-logo {
+  height: 40px;
+  margin-bottom: 16px;
+}
+
+.top-card {
+  background-color: #5763a5;
+  border-radius: 12px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.form {
+  background-color: #454f84;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.form-title {
+  color: #ffffff;
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.input-row {
+  background: #ffffff;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+}
+
+.icon {
+  height: 20px;
+  margin-right: 10px;
+}
+
+.text-input {
+  border: none;
+  outline: none;
+  background: transparent;
+  flex: 1;
+  font-size: 14px;
+}
+
+.add-btn {
+  margin-top: 8px;
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+.hero-img {
+  width: 100%;
+  max-width: 320px;
+  justify-self: center;
+}
+
+.sm-only {
+  display: none;
+}
+@media (max-width: 767px) {
+  .top-card {
+    grid-template-columns: 1fr;
+  }
+  .lg-only {
+    display: none;
+  }
+  .sm-only {
+    display: block;
+  }
+}
+
+.bottom-card {
+  margin-top: 16px;
+  background-color: #5763a5;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.list-header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.count-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.your-pass {
+  color: #ffffff;
+  font-size: 18px;
+  margin: 0;
+}
+.count-badge {
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.search-row {
+  background: #ffffff;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  padding: 6px 10px;
+  width: 240px;
+}
+
+.show-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+  color: #ffffff;
+}
+
+.cards {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+}
+
+.empty-wrap {
+  text-align: center;
+  padding: 24px 0;
+}
+
+.empty-img {
+  width: 260px;
+  max-width: 100%;
+}
+.empty-text {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.amber {
+  background-color: #f59e0b;
+}
+.blue {
+  background-color: #0ea5e9;
+}
+.orange {
+  background-color: #f97316;
+}
+.emerald {
+  background-color: #10b981;
+}
+.teal {
+  background-color: #14b8a6;
+}
+.red {
+  background-color: #b91c1c;
+}
+.violet {
+  background-color: #7683cb;
+}
